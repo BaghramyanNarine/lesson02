@@ -1,0 +1,13 @@
+{
+  "name": "lesson2",
+  "version": "1.0.0",
+  "description": "Kratkoe opisaniye",
+  "main": "info.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
